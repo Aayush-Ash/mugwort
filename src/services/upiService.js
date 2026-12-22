@@ -1,10 +1,10 @@
-// 1-Click UPI Deep Linking & Dynamic QR Code Engine for Indian D2C Checkout
+// 1-Click UPI Deep Linking & Dynamic QR Code Engine for MODERN FOLK Checkout
 import QRCode from 'qrcode';
 
 export const UPI_CONFIG = {
-  vpa: 'mugwortwellness@icici',
-  merchantName: 'Mugwort Herbal Wellness India',
-  currency: 'INR'
+  vpa: 'modernfolk@icici',
+  merchantName: 'MODERN FOLK Wellness India',
+  currency: 'INR',
 };
 
 export const POPULAR_UPI_APPS = [
@@ -14,7 +14,7 @@ export const POPULAR_UPI_APPS = [
     scheme: 'tez://upi/pay',
     fallback: 'upi://pay',
     iconColor: 'bg-white text-blue-600 border border-neutral-200',
-    popularBadge: 'Popular'
+    popularBadge: 'Popular',
   },
   {
     id: 'phonepe',
@@ -22,14 +22,14 @@ export const POPULAR_UPI_APPS = [
     scheme: 'phonepe://pay',
     fallback: 'upi://pay',
     iconColor: 'bg-purple-700 text-white',
-    popularBadge: 'Most Used'
+    popularBadge: 'Most Used',
   },
   {
     id: 'paytm',
     name: 'Paytm UPI',
     scheme: 'paytmmp://pay',
     fallback: 'upi://pay',
-    iconColor: 'bg-cyan-500 text-white'
+    iconColor: 'bg-cyan-500 text-white',
   },
   {
     id: 'cred',
@@ -37,15 +37,15 @@ export const POPULAR_UPI_APPS = [
     scheme: 'cred://pay',
     fallback: 'upi://pay',
     iconColor: 'bg-neutral-900 text-white',
-    popularBadge: 'Cashback'
+    popularBadge: 'Cashback',
   },
   {
     id: 'bhim',
     name: 'BHIM UPI',
     scheme: 'upi://pay',
     fallback: 'upi://pay',
-    iconColor: 'bg-amber-600 text-white'
-  }
+    iconColor: 'bg-amber-600 text-white',
+  },
 ];
 
 export function buildUpiUri({ vpa = UPI_CONFIG.vpa, name = UPI_CONFIG.merchantName, amount, orderId, note }) {
@@ -56,20 +56,19 @@ export function buildUpiUri({ vpa = UPI_CONFIG.vpa, name = UPI_CONFIG.merchantNa
     am: Number(amount).toFixed(2),
     cu: 'INR',
     tn: transactionNote,
-    tr: orderId
+    tr: orderId,
   });
   return `upi://pay?${params.toString()}`;
 }
 
 export function buildAppSpecificUri(appId, upiPayload) {
   const baseUri = buildUpiUri(upiPayload);
-  const app = POPULAR_UPI_APPS.find(a => a.id === appId);
+  const app = POPULAR_UPI_APPS.find((a) => a.id === appId);
   if (!app) return baseUri;
-  
+
   if (app.scheme.startsWith('upi://')) {
     return baseUri;
   }
-  // Replace upi:// with app custom scheme
   return baseUri.replace('upi://', app.scheme.replace('/pay', '') + '/');
 }
 
@@ -79,10 +78,10 @@ export async function generateUpiQrCode(upiUri) {
       width: 280,
       margin: 2,
       color: {
-        dark: '#0f172a',
-        light: '#ffffff'
+        dark: '#43501D',
+        light: '#FAF4EC',
       },
-      errorCorrectionLevel: 'M'
+      errorCorrectionLevel: 'M',
     });
     return dataUrl;
   } catch (err) {

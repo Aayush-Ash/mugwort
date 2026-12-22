@@ -12,17 +12,17 @@ export function ShopProvider({ children }) {
   const [selectedProductId, setSelectedProductId] = useState(2);
   const selectedProduct = RITUAL_PRODUCTS.find(p => p.id === selectedProductId) || RITUAL_PRODUCTS[1];
 
-  // Selected Color variant
-  const [selectedColor, setSelectedColor] = useState('Olive Green');
+  // Selected Color variant (MODERN FOLK Palette Edition)
+  const [selectedColor, setSelectedColor] = useState('Forest Olive');
 
   // Cart state & toast notification
   const [cartItems, setCartItems] = useState([
-    { productId: 1, color: 'Olive Green', quantity: 1 }
+    { productId: 1, color: 'Forest Olive', quantity: 1 }
   ]);
   const [cartToast, setCartToast] = useState(null);
 
   const addToCart = (productId = 1, color = selectedColor) => {
-    const activeColor = color || selectedColor || 'Olive Green';
+    const activeColor = color || selectedColor || 'Forest Olive';
     setSelectedColor(activeColor);
     setSelectedProductId(productId || 1);
 
@@ -35,7 +35,7 @@ export function ShopProvider({ children }) {
     });
 
     setCartToast({
-      message: `Added ${activeColor} Muscle Tapper to Cart`,
+      message: `Added ${activeColor} Tapper to Bag`,
       color: activeColor,
       time: Date.now()
     });
@@ -45,7 +45,7 @@ export function ShopProvider({ children }) {
     }, 4500);
   };
 
-  // Currency Mode (Default '$' as in mockup; supports INR toggle)
+  // Currency Mode (Default '$' as editorial storefront; supports ₹ toggle)
   const [currency, setCurrency] = useState('$');
 
   // 2. Coupon state
@@ -141,11 +141,8 @@ export function ShopProvider({ children }) {
     const baseMrp = selectedProduct.mrp;
     const basePrice = selectedProduct.price;
     const baseSavings = baseMrp - basePrice;
+    const shipping = 0; // Free worldwide & pan-India courier for MODERN FOLK rituals
 
-    // Shipping
-    const shipping = 0; // Free worldwide & pan-India shipping for MORA·MORI rituals
-
-    // Coupon discount
     let couponDiscount = 0;
     if (appliedCoupon) {
       if (appliedCoupon.code === 'RELIEF50' || appliedCoupon.code === 'RITUAL15') {
@@ -155,11 +152,10 @@ export function ShopProvider({ children }) {
       }
     }
 
-    // Prepaid discount (Instant ₹30 or $4 discount for Razorpay / UPI)
     const prepaidDiscount = (paymentMethod === 'upi' || paymentMethod === 'razorpay') ? (currency === '$' ? 4 : 30) : 0;
 
     let calculatedTotal = Math.max(1, basePrice + shipping - couponDiscount - prepaidDiscount);
-    const finalAmount = isTestMode ? (currency === '$' ? 1 : 1) : calculatedTotal;
+    const finalAmount = isTestMode ? 1 : calculatedTotal;
     const totalSavings = baseMrp - finalAmount;
 
     return {
@@ -216,7 +212,6 @@ export function ShopProvider({ children }) {
     setCouponError('');
   };
 
-  // Open checkout with specific product & color
   const openCheckoutWithProduct = (productId, color) => {
     if (productId) setSelectedProductId(productId);
     if (color) setSelectedColor(color);
@@ -226,7 +221,7 @@ export function ShopProvider({ children }) {
 
   // Place order
   const placeOrder = async (method = paymentMethod, paymentDetails = {}) => {
-    const orderId = paymentDetails.orderId || `MORA-${Math.floor(100000 + Math.random() * 900000)}`;
+    const orderId = paymentDetails.orderId || `MF-${Math.floor(100000 + Math.random() * 900000)}`;
     const currentPricing = calculatePricing();
 
     const shipment = await shiprocket.createShipment({
@@ -260,11 +255,8 @@ export function ShopProvider({ children }) {
 
     setCurrentOrder(orderObj);
     setActiveTrackingShipment(shipment);
-
-    // Clear cart upon successful order completion
     setCartItems([]);
 
-    // Automated WhatsApp trigger
     const waConfirmation = whatsapp.getTemplateOrderConfirmation({
       orderId,
       customer,
@@ -285,7 +277,8 @@ export function ShopProvider({ children }) {
       confetti({
         particleCount: 70,
         spread: 60,
-        origin: { y: 0.6 }
+        origin: { y: 0.6 },
+        colors: ['#43501D', '#C65A24', '#F6E9DB', '#A7B08A', '#2D4A5A']
       });
     } catch (e) {}
 
@@ -299,7 +292,9 @@ export function ShopProvider({ children }) {
         products: RITUAL_PRODUCTS,
         selectedProductId,
         setSelectedProductId,
+        setSelectedBundleId: setSelectedProductId,
         selectedProduct,
+        selectedBundle: selectedProduct,
         selectedColor,
         setSelectedColor,
         currency,
@@ -326,6 +321,7 @@ export function ShopProvider({ children }) {
         currentOrder,
         setCurrentOrder,
         openCheckoutWithProduct,
+        openCheckoutWithBundle: openCheckoutWithProduct,
         cartItems,
         setCartItems,
         addToCart,

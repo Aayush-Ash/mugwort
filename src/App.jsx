@@ -2,6 +2,7 @@ import React from 'react';
 import { ShopProvider, useShop } from './context/ShopContext';
 import MoraNavbar from './components/MoraNavbar';
 import MoraHero from './components/MoraHero';
+import BrandEssenceSection from './components/BrandEssenceSection';
 import VideoShowcaseSection from './components/VideoShowcaseSection';
 import ThreeColorsShowcaseSection from './components/ThreeColorsShowcaseSection';
 import DailyPracticeSection from './components/DailyPracticeSection';
@@ -25,18 +26,18 @@ function StoreLayout() {
   const frameWidth = viewportMode === 'mobile-iphone' ? 'max-w-[410px]' : viewportMode === 'mobile-galaxy' ? 'max-w-[430px]' : 'w-full';
 
   return (
-    <div className={`min-h-screen bg-[#f6f1e8] text-[#2c241c] ${isMobileSim ? 'py-8 px-2 flex flex-col items-center justify-center bg-[#1d1712]' : ''}`}>
+    <div className={`min-h-screen bg-[#FAF4EC] text-[#242117] ${isMobileSim ? 'py-8 px-2 flex flex-col items-center justify-center bg-[#2A3312]' : ''}`}>
       
       {/* Device Viewport Bar if Mobile Simulator is Active */}
       {isMobileSim && (
-        <div className="mb-4 bg-[#281f18] border border-[#44372c] rounded-full px-5 py-2 flex items-center gap-3 text-xs shadow-2xl text-white">
-          <span className="text-[#e2ad67] font-semibold flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#8ea77b] animate-ping" />
+        <div className="mb-4 bg-[#43501D] border border-[#A7B08A]/40 rounded-full px-5 py-2 flex items-center gap-3 text-xs shadow-2xl text-[#F6E9DB]">
+          <span className="text-[#F6E9DB] font-semibold flex items-center gap-1.5">
+            <span className="w-2 h-2 rounded-full bg-[#C65A24] animate-ping" />
             Emulating {viewportMode === 'mobile-iphone' ? 'iPhone 15 Pro' : 'Galaxy S24'}
           </span>
           <button
             onClick={() => setViewportMode('desktop')}
-            className="text-[#bbaea0] hover:text-white underline cursor-pointer text-[11px]"
+            className="text-[#A7B08A] hover:text-white underline cursor-pointer text-[11px]"
           >
             Switch to Full Desktop
           </button>
@@ -45,32 +46,35 @@ function StoreLayout() {
 
       {/* Main Container / Mobile Device Bezel Frame */}
       <div className={`w-full ${frameWidth} transition-all duration-300 relative ${
-        isMobileSim ? 'border-4 border-[#3a2e24] rounded-[44px] overflow-hidden shadow-2xl bg-[#f6f1e8] ring-8 ring-[#221a14]' : ''
+        isMobileSim ? 'border-4 border-[#43501D] rounded-[44px] overflow-hidden shadow-2xl bg-[#FAF4EC] ring-8 ring-[#2C3513]' : ''
       }`}>
         
         {/* Section 01: Navbar & Hero Section */}
         <MoraNavbar />
         <MoraHero />
 
-        {/* Section 01.5: Video Showcase (How & Why We Use This with Glass Effect Border) */}
+        {/* Brand Guidelines Essence & Pattern Architecture */}
+        <BrandEssenceSection />
+
+        {/* Interactive Video Showcase (How & Why We Use This) */}
         <VideoShowcaseSection />
 
-        {/* Section 03: Available in 3 Colors (Interactive Touch & 1-Click Buy / Add to Cart) */}
+        {/* Available in 3 Colors Showcase */}
         <ThreeColorsShowcaseSection />
 
-        {/* Section 02: The Daily Practice (4 Ways to Use) */}
+        {/* The Daily Practice (4 Ways to Use) */}
         <DailyPracticeSection />
 
-        {/* Section 03: The Botanical Anatomy & The Ritual */}
+        {/* The Botanical Anatomy & The Ritual */}
         <BotanicalAnatomySection />
 
-        {/* Section 04: Curated Rituals & Best Sellers */}
+        {/* Curated Rituals & Best Sellers */}
         <CuratedRitualsSection />
 
-        {/* Section 05: Voices of the Ritual & Press */}
+        {/* Voices of the Ritual & Press */}
         <VoicesAndPressSection />
 
-        {/* Section 06: Brand Manifesto & Footer */}
+        {/* Brand Manifesto & Reversed Forest Footer */}
         <ManifestoAndFooter />
 
         {/* Sticky Buy & Action Bar */}

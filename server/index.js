@@ -19,7 +19,7 @@ app.get('/health', (req, res) => {
   const config = checkRazorpayConfig();
   res.json({
     status: 'OK',
-    server: 'MORA · MORI Payment Server',
+    server: 'MODERN FOLK Payment Server',
     time: new Date().toISOString(),
     razorpayConfigured: config.configured
   });
@@ -28,7 +28,7 @@ app.get('/health', (req, res) => {
 app.listen(PORT, () => {
   const config = checkRazorpayConfig();
   console.log(`\n=================================================`);
-  console.log(`  MORA · MORI® Razorpay Server Running on :${PORT}`);
+  console.log(`  MODERN FOLK Razorpay Server Running on :${PORT}`);
   console.log(`=================================================`);
   if (config.configured) {
     console.log(`  ✓ Razorpay Mode: ACTIVE (Key: ${config.keyId.substring(0, 10)}...)`);

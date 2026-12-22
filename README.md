@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🌿 MORA · MORI®
+# 🌿 MODERN FOLK
 
-### Ancient Herbal Meridian Tapping Ritual & Luxury D2C E-Commerce System
+### The Intersection of Ayurveda & Asian Living
 
-*“Tap for relief, recovery and everyday vitality.”*
+*“A contemporary wellness and lifestyle brand uniting Ayurvedic botanical wisdom with Asian balance.”*
 
 [![React 19](https://img.shields.io/badge/React-19.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
@@ -28,16 +28,16 @@
 
 ## 📖 Project Overview
 
-**MORA · MORI®** is a high-converting, luxury direct-to-consumer (D2C) wellness single-product landing page and friction-free checkout application. 
+**MODERN FOLK** is a contemporary D2C wellness and lifestyle storefront built around Brand Guidelines V1.0 — uniting **Ayurveda & Asian living**.
 
-Reimagining traditional Eastern moxibustion meridian tapping for contemporary desks, endurance athletes, and daily recovery routines, the platform pairs an organic editorial aesthetic with a robust full-stack Indian & global checkout architecture.
+Pairing natural Forest (`#43501D`), Terracotta (`#C65A24`), Sand (`#F6E9DB`), Sage (`#A7B08A`), and Indigo (`#2D4A5A`) visual tokens with Editorial Serif + Inter/Source Sans typography and the official Archway emblem, the application delivers a cohesive storytelling experience backed by seamless Indian & global D2C checkout.
 
 ### Key Highlights
-- **Editorial Luxury Aesthetic**: Warm limestone travertine textures (`#f6f1e8`), Playfair Display & Cormorant Garamond typography, organic green curved brush underlines, and soft amber glow highlights.
-- **Interactive Multimedia**: Interactive product hotspots, a 15-second guided meridian ritual walkthrough, and an ingredient breakdown modal.
-- **Frictionless D2C Indian Checkout**: 1-Click UPI deep linking (Google Pay, PhonePe, Paytm, CRED), on-the-fly dynamic QR code rendering, and OTP-verified Cash on Delivery (COD) to prevent RTO.
-- **Automated Logistics & Recovery**: Shiprocket/NimbusPost AWB allocation and live transit tracking, paired with automated WhatsApp cart abandonment reminders.
-- **Responsive Mobile Diagnostic Hub**: Built-in viewport switchers (iPhone 15 Pro & Galaxy S24) and 1-click ₹1 test order pipelines.
+- **Official Brand Guidelines V1.0 System**: Forest (`#43501D`), Terracotta (`#C65A24`), Sand (`#F6E9DB`), Sage (`#A7B08A`), and Indigo (`#2D4A5A`), Seigaiha wave motifs, lotus & botanical pillars, and the Archway monogram.
+- **Interactive Multimedia**: Interactive product hotspots, 4 motion video cards with How/Why tabs, a 15-second guided meridian ritual player, and a botanical alchemy modal.
+- **Frictionless D2C Checkout**: Razorpay live gateway, 1-Click UPI deep linking (Google Pay, PhonePe, Paytm, CRED), dynamic QR codes, and OTP-verified Cash on Delivery (COD).
+- **Automated Logistics & Recovery**: Shiprocket/NimbusPost AWB allocation and live transit tracking, paired with automated WhatsApp cart abandonment triggers.
+- **Responsive Mobile Diagnostic Hub**: Built-in viewport switchers (iPhone 15 Pro & Galaxy S24) and 1-click ₹1 test pipelines.
 
 ---
 
@@ -47,7 +47,7 @@ The store duplicates a 6-part editorial structure:
 
 ```mermaid
 flowchart TD
-    A["01. Hero & Navigation<br/>(MORA · MORI® Brand, Hotspots, 15s Ritual Player, Feature Strip)"] --> B["02. The Daily Practice<br/>(4 Ways to Use: Desk, Bike, Gym, Trail Run)"]
+    A["01. Hero & Brand Essence<br/>(MODERN FOLK Archway Emblem, 3 Brand Pillars, Seigaiha & Botanical Motifs)"] --> B["02. The Daily Ritual in Motion<br/>(4 Video Guides + 3 Earthen Editions Showcase)"]
     B --> C["03. Botanical Anatomy & The Ritual<br/>(Exploded Core, Linen Weave, Bamboo Recoil + 3 Steps)"]
     C --> D["04. Curated Rituals & Best Sellers<br/>(The Hammer $48, Complete Set $78, On-the-Go Duo $56)"]
     D --> E["05. Voices of the Ritual & Press<br/>(Vogue, Goop, AD, Well+Good + Verified Reviews)"]
@@ -55,15 +55,10 @@ flowchart TD
     F --> G["Frictionless Checkout<br/>(1-Click UPI, Dynamic QR, OTP COD, Shiprocket Sync)"]
 ```
 
-### 1. Hero Section & Navigation
-- **Editorial Brand Header**: `MORA · MORI®` brand identity with currency switcher (`$` / `₹`), search, and cart indicator.
-- **Main Headline**: *“Tap for relief, recovery and everyday vitality.”* featuring a hand-drawn SVG organic brush underline.
-- **Interactive Hotspot Pins**:
-  - `INFUSED WITH MUGWORT` (pins directly on the wild herbal sphere)
-  - `INFUSE WITH DEEP PLUM` (pins on the plum variant)
-  - `BAMBOO-CORE FLEX` (pins on the natural rope-wrapped bamboo handle)
-- **15-Second Guided Ritual Modal**: Clicking *“Watch the 15s Ritual ▶”* opens a live phase-by-phase audio/visual meridian tapping coach.
-- **Espresso Bottom Feature Strip**: 4-column quick-trust indicators (*Infused with mugwort*, *Eases muscle tension*, *Supports circulation & recovery*, *Perfect for desk, travel & workouts*).
+### 1. Hero Section, Brand Essence & Navigation
+- **Official Brand Header**: `MODERN FOLK` Horizontal Archway Emblem with currency switcher (`$` / `₹`), search, and shopping bag.
+- **Main Headline**: *“Wellness tools for ritual, balance & everyday life.”* with a Terracotta (`#C65A24`) hand-drawn SVG brush underline.
+- **Brand Essence Section (`01`)**: Showcases *Ancient Wisdom* (Lotus), *Asian Aesthetic* (Seigaiha Waves), and *Modern Living* (Botanical Leaf), alongside the colour spectrum gradient bar and motif tiles.
 
 ### 2. The Daily Practice (4 Ways to Use)
 Four full-bleed cards detailing real-life movement rituals:
@@ -95,8 +90,8 @@ Four full-bleed cards detailing real-life movement rituals:
 - **Clinical Review Card**: Dr. Kenji Sato (Licensed Acupuncturist) with ergonomic balance praise.
 
 ### 6. Brand Manifesto & Footer
-- **The Philosophy**: *“Slow Down. Tap In. Restore.”* with newsletter signup pill that automatically unlocks and applies the **`RITUAL15`** coupon.
-- **Deep Espresso Brown Footer**: 4 comprehensive link columns (*Shop*, *The Practice*, *Our Craft*, *Support*), copyright signature, and social channels.
+- **The Philosophy**: *“Wellness for Everyday Life. Slow Down.”* with Terracotta rising sun emblem and newsletter pill applying **`RITUAL15`**.
+- **Reversed Forest Green Footer (`#43501D`)**: Features the reversed cream/sand `MODERN FOLK` Archway emblem, Seigaiha wave base pattern, 4 link columns, and tagline *"The Intersection of Ayurveda & Asian Living."*
 
 ---
 
@@ -254,7 +249,7 @@ Run `node test-suite.js` to execute the automated verification suite:
 
 ```text
 ================================================================
-🌿 RUNNING COMPREHENSIVE MORA · MORI® THEME VERIFICATION SUITE
+🌿 RUNNING COMPREHENSIVE MODERN FOLK BRAND VERIFICATION SUITE
 ================================================================
 
 ▶ [Curated Rituals] Verifying Products & Packaging Data...
@@ -279,7 +274,7 @@ Run `node test-suite.js` to execute the automated verification suite:
   ✓ Shiprocket Manifest Generated: AWB #SR-BLU-338601459
   ✓ WhatsApp Cart Recovery Trigger Verified
 
-🎉 ALL MORA · MORI® VERIFICATION CHECKS PASSED WITH 0 ERRORS!
+🎉 ALL MODERN FOLK VERIFICATION CHECKS PASSED WITH 0 ERRORS!
 ```
 
 ---

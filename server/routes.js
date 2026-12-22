@@ -87,7 +87,7 @@ router.post('/create-order', async (req, res) => {
       currency: 'INR',
       receipt: receipt || `rcpt_${Date.now()}`,
       notes: {
-        platform: 'MORA_MORI_WEB',
+        platform: 'MODERN_FOLK_WEB',
         ...notes
       }
     };

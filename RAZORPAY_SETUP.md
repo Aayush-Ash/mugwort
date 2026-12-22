@@ -59,7 +59,7 @@ npm run dev:all
 When started, the terminal will indicate the Razorpay status:
 ```
 =================================================
-  MORA · MORI® Razorpay Server Running on :5000
+  MODERN FOLK Razorpay Server Running on :5000
 =================================================
   ✓ Razorpay Mode: ACTIVE (Key: rzp_test_1...)
 =================================================
