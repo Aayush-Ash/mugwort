@@ -16,12 +16,12 @@ export default function BotanicalAnatomySection() {
   };
 
   return (
-    <section id="botanical-anatomy" className="py-16 sm:py-24 bg-[#F6E9DB] relative border-y border-[#E5D8C7]">
+    <section id="botanical-anatomy" className="py-12 sm:py-24 bg-[#F6E9DB] relative border-y border-[#E5D8C7]">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
 
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <div className="text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-3">
+        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-16">
+          <div className="text-[11px] sm:text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-2.5 sm:mb-3">
             TRADITIONAL BOTANICAL CRAFT
           </div>
           <h2 className="font-serif-luxury text-3xl sm:text-4xl md:text-5xl text-[#242117] font-normal leading-tight">
@@ -47,17 +47,17 @@ export default function BotanicalAnatomySection() {
         </div>
 
         {/* 2-Column Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-stretch">
 
-          <div className="lg:col-span-8 rounded-3xl overflow-hidden relative shadow-sm border border-[#D4C5B0] bg-[#FAF4EC]">
+          <div className="lg:col-span-8 rounded-2xl sm:rounded-3xl overflow-hidden relative shadow-sm border border-[#D4C5B0] bg-[#FAF4EC]">
             <img
               src="/assets/mora-mori/anatomy_card.png"
               alt="MODERN FOLK Herbal Tapper Cross Section and Botanical Anatomy"
-              className="w-full h-full object-cover min-h-[380px] sm:min-h-[460px]"
+              className="w-full h-auto lg:h-full object-contain lg:object-cover"
             />
           </div>
 
-          <div className="lg:col-span-4 rounded-3xl p-6 sm:p-8 bg-[#FAF4EC]/95 backdrop-blur-md border border-[#D4C5B0] shadow-sm flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-4 rounded-2xl sm:rounded-3xl p-5 sm:p-8 bg-[#FAF4EC]/95 backdrop-blur-md border border-[#D4C5B0] shadow-sm flex flex-col justify-between space-y-5 sm:space-y-6">
             <div>
               <div className="text-[11px] font-semibold tracking-[0.24em] uppercase text-[#43501D] mb-6 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#C65A24]" />

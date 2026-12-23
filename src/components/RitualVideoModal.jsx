@@ -94,23 +94,23 @@ export default function RitualVideoModal() {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-[#222911]/85 backdrop-blur-md overflow-y-auto">
-      <div className="relative w-full max-w-4xl glass-card-border bg-[#FAF4EC]/95 rounded-[32px] shadow-2xl p-5 sm:p-7 overflow-hidden my-auto border-2 border-[#D4C5B0]">
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-5 bg-[#222911]/85 backdrop-blur-md overflow-y-auto">
+      <div className="relative w-full max-w-4xl glass-card-border bg-[#FAF4EC]/98 rounded-t-3xl sm:rounded-[32px] shadow-2xl p-4 sm:p-7 overflow-y-auto max-h-[94dvh] my-0 sm:my-auto border-2 border-[#D4C5B0]">
 
         <button
           onClick={() => {
             setIsRitualVideoOpen(false);
             if (videoRef.current) videoRef.current.pause();
           }}
-          className="absolute top-5 right-5 w-9 h-9 rounded-full bg-[#F6E9DB] hover:bg-[#EFE0CF] text-[#43501D] flex items-center justify-center cursor-pointer transition-colors z-30 shadow-sm"
+          className="sticky sm:absolute top-3 sm:top-5 ml-auto sm:ml-0 right-3 sm:right-5 w-9 h-9 rounded-full bg-[#F6E9DB] hover:bg-[#EFE0CF] text-[#43501D] flex items-center justify-center cursor-pointer transition-colors z-30 shadow-sm"
         >
           <X className="w-4 h-4" />
         </button>
 
-        <div className="text-center space-y-1 mb-5">
-          <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.24em] uppercase text-[#43501D]">
+        <div className="text-center space-y-1 mb-4 sm:mb-5 -mt-6 sm:mt-0 px-8">
+          <div className="inline-flex items-center gap-1.5 text-[10.5px] sm:text-[11px] font-semibold tracking-[0.2em] uppercase text-[#43501D]">
             <Sparkles className="w-3 h-3 text-[#C65A24]" />
-            <span>MODERN FOLK GUIDED MERIDIAN PRACTICE</span>
+            <span>MODERN FOLK GUIDED PRACTICE</span>
           </div>
           <h3 className="font-serif-luxury text-2xl sm:text-3xl text-[#242117] font-normal">
             {currentVideo.title}
@@ -120,7 +120,7 @@ export default function RitualVideoModal() {
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-6">
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2 mb-5 sm:mb-6">
           {RITUAL_VIDEOS.map((vid, i) => (
             <button
               key={vid.id}
@@ -128,7 +128,7 @@ export default function RitualVideoModal() {
                 setCurrentIdx(i);
                 if (setActiveVideoIndex) setActiveVideoIndex(i);
               }}
-              className={`text-xs px-3.5 py-1.5 rounded-full cursor-pointer transition-all ${
+              className={`text-xs px-3 py-1.5 rounded-full cursor-pointer transition-all truncate ${
                 currentIdx === i
                   ? 'bg-[#43501D] text-[#F6E9DB] font-medium shadow-md'
                   : 'glass-badge-pill text-[#5C5544] hover:text-[#43501D]'
@@ -139,17 +139,18 @@ export default function RitualVideoModal() {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 items-center">
           <div className="md:col-span-5 flex justify-center">
-            <div className="glass-video-wrapper w-full max-w-[280px] aspect-[9/16] relative rounded-2xl overflow-hidden shadow-2xl">
+            <div className="glass-video-wrapper w-full max-w-[230px] sm:max-w-[270px] aspect-[9/16] relative rounded-2xl overflow-hidden shadow-2xl">
               <video
+                key={currentVideo.videoSrc}
                 ref={videoRef}
-                src={currentVideo.videoSrc}
-                poster={currentVideo.poster}
+                src={`${currentVideo.videoSrc}#t=0.1`}
                 playsInline
                 autoPlay
                 loop
                 muted={isMuted}
+                preload="metadata"
                 onTimeUpdate={handleTimeUpdate}
                 onClick={togglePlay}
                 className="w-full h-full object-cover cursor-pointer"
@@ -178,17 +179,12 @@ export default function RitualVideoModal() {
                 </div>
               )}
 
-              <div className="absolute bottom-0 inset-x-0 z-20 bg-gradient-to-t from-[#222911]/95 via-[#222911]/40 to-transparent p-3 pt-6">
-                <div className="flex items-center justify-between text-[11px] text-[#F6E9DB] font-mono mb-1.5">
-                  <span>00:{Math.floor(currentTime) < 10 ? `0${Math.floor(currentTime)}` : Math.floor(currentTime)}</span>
-                  <span>00:{Math.floor(duration) < 10 ? `0${Math.floor(duration)}` : Math.floor(duration)}</span>
-                </div>
-                <div className="w-full h-1.5 bg-white/25 rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-[#C65A24] transition-all duration-100 rounded-full"
-                    style={{ width: `${progress}%` }}
-                  />
-                </div>
+              {/* Thin unobstructed scrubber along bottom */}
+              <div className="absolute bottom-0 inset-x-0 z-20 h-1.5 bg-white/25">
+                <div
+                  className="h-full bg-[#C65A24] transition-all duration-100 rounded-r-full"
+                  style={{ width: `${progress}%` }}
+                />
               </div>
             </div>
           </div>

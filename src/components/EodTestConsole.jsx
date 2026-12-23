@@ -94,13 +94,15 @@ export default function EodTestConsole() {
 
   return (
     <>
-      <div className="fixed bottom-20 right-4 z-40 flex items-center gap-2">
+      <div className="fixed bottom-[66px] right-3 sm:bottom-20 sm:right-4 z-30 flex items-center gap-2">
         <button
           onClick={() => setIsEodConsoleOpen(true)}
-          className="bg-[#C65A24] hover:bg-[#AD4B1B] text-[#FAF4EC] font-bold text-xs sm:text-sm py-2.5 px-4 rounded-full shadow-xl flex items-center gap-2 cursor-pointer border border-[#F6E9DB]/40"
+          title="Open QA Test Hub"
+          className="bg-[#C65A24]/95 hover:bg-[#AD4B1B] text-[#FAF4EC] font-bold text-[11px] sm:text-xs py-1.5 px-2.5 sm:py-2.5 sm:px-4 rounded-full shadow-lg flex items-center gap-1 sm:gap-2 cursor-pointer border border-[#F6E9DB]/40 backdrop-blur-sm"
         >
-          <Zap className="w-4 h-4 fill-current" />
-          <span>QA Test Hub</span>
+          <Zap className="w-3.5 h-3.5 fill-current" />
+          <span className="hidden sm:inline">QA Test Hub</span>
+          <span className="sm:hidden">QA</span>
         </button>
       </div>
 

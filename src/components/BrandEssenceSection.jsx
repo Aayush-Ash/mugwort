@@ -36,20 +36,20 @@ export default function BrandEssenceSection() {
   return (
     <section
       id="brand-essence"
-      className="py-16 sm:py-20 bg-[#F6E9DB] border-y border-[#E5D8C7] relative overflow-hidden"
+      className="py-12 sm:py-20 bg-[#F6E9DB] border-y border-[#E5D8C7] relative overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 space-y-8 sm:space-y-12">
 
         {/* Top Row: Brand Guidelines 01 Layout (Statement Left + 3 Pillars Right) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
 
           {/* Left: Brand Essence Editorial Quote */}
-          <div className="lg:col-span-5 space-y-5 lg:border-r lg:border-[#D4C5B0] lg:pr-10">
+          <div className="lg:col-span-5 space-y-4 sm:space-y-5 lg:border-r lg:border-[#D4C5B0] lg:pr-10">
             <div className="text-[11px] font-semibold tracking-[0.22em] uppercase text-[#6B6350]">
               01 &nbsp; BRAND ESSENCE
             </div>
 
-            <h2 className="font-serif-luxury text-3xl sm:text-4xl text-[#242117] font-normal leading-[1.2]">
+            <h2 className="font-serif-luxury text-2xl sm:text-4xl text-[#242117] font-normal leading-[1.2]">
               A contemporary wellness and lifestyle brand at the intersection of Ayurveda &amp; Asian living.
             </h2>
 

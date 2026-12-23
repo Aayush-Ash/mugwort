@@ -69,8 +69,8 @@ export default function CheckoutModal() {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-[#222911]/80 backdrop-blur-md overflow-y-auto">
-      <div className="relative w-full max-w-4xl bg-[#FAF4EC] border border-[#D4C5B0] rounded-3xl shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col text-[#242117]">
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-[#222911]/80 backdrop-blur-md overflow-y-auto">
+      <div className="relative w-full max-w-4xl bg-[#FAF4EC] border border-[#D4C5B0] rounded-t-3xl sm:rounded-3xl shadow-2xl overflow-hidden my-0 sm:my-auto max-h-[94dvh] sm:max-h-[92vh] flex flex-col text-[#242117]">
 
         {/* Modal Header */}
         <div className="bg-[#F6E9DB] px-6 py-4 border-b border-[#E5D8C7] flex items-center justify-between">

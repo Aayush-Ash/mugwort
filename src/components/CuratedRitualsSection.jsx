@@ -6,12 +6,12 @@ export default function CuratedRitualsSection() {
   const { openCheckoutWithProduct, setSelectedProductId, currency, selectedColor, setSelectedColor } = useShop();
 
   return (
-    <section id="curated-rituals" className="py-16 sm:py-24 bg-[#FAF4EC] relative">
+    <section id="curated-rituals" className="py-12 sm:py-24 bg-[#FAF4EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
 
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-          <div className="text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-3">
+        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
+          <div className="text-[11px] sm:text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-2.5 sm:mb-3">
             CURATED RITUALS
           </div>
           <h2 className="font-serif-luxury text-3xl sm:text-4xl md:text-5xl text-[#242117] font-normal leading-tight">
@@ -37,16 +37,16 @@ export default function CuratedRitualsSection() {
         </div>
 
         {/* 3 Product Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-8 items-stretch">
           {RITUAL_PRODUCTS.map((product) => {
             const isFeatured = product.featured;
 
             return (
               <div
                 key={product.id}
-                className={`relative rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 bg-[#FCF8F3] border ${
+                className={`relative rounded-3xl p-5 sm:p-7 flex flex-col justify-between transition-all duration-300 bg-[#FCF8F3] border ${
                   isFeatured
-                    ? 'glow-terracotta-box border-[#C65A24] transform md:-translate-y-2'
+                    ? 'glow-terracotta-box border-[#C65A24] mt-3 md:mt-0 transform md:-translate-y-2'
                     : 'border-[#E5D8C7] hover:border-[#A7B08A]'
                 }`}
               >

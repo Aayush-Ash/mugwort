@@ -250,19 +250,19 @@ export default function ModernFolkLogo({
 
   // Default: Horizontal Logo (Website / Header per Panel 02)
   return (
-    <div className={`inline-flex items-center gap-2.5 sm:gap-3 select-none ${className}`}>
+    <div className={`inline-flex items-center gap-2 sm:gap-3 select-none ${className}`}>
       <ArchwayEmblem
-        className="w-9 h-11 sm:w-10 sm:h-12 shrink-0"
+        className="w-8 h-9 sm:w-10 sm:h-12 shrink-0"
         primaryColor="#43501D"
         sunColor="#C65A24"
         surfaceColor="#FAF4EC"
       />
       <div className="flex flex-col leading-none">
-        <span className="font-serif-luxury text-lg sm:text-2xl tracking-[0.12em] text-[#242117] font-medium uppercase">
+        <span className="font-serif-luxury text-[16px] sm:text-2xl tracking-[0.1em] sm:tracking-[0.12em] text-[#242117] font-medium uppercase whitespace-nowrap">
           MODERN FOLK
         </span>
         {showTagline && (
-          <span className="hidden sm:block mt-1 text-[8.5px] lg:text-[9px] tracking-[0.2em] uppercase text-[#43501D]/90 font-semibold">
+          <span className="hidden md:block mt-1 text-[8.5px] lg:text-[9px] tracking-[0.2em] uppercase text-[#43501D]/90 font-semibold whitespace-nowrap">
             THE INTERSECTION OF AYURVEDA &amp; ASIAN LIVING
           </span>
         )}

@@ -77,11 +77,11 @@ export default function ThreeColorsShowcaseSection() {
   const mrpDisplay = currency === '$' ? '$60' : '₹4,999';
 
   return (
-    <section id="colors-showcase" className="py-16 sm:py-24 bg-[#F6E9DB] relative overflow-hidden border-t border-[#E5D8C7]">
+    <section id="colors-showcase" className="py-12 sm:py-24 bg-[#F6E9DB] relative overflow-hidden border-t border-[#E5D8C7]">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
 
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
+        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#FAF4EC] border border-[#D4C5B0] text-[11px] font-semibold tracking-[0.22em] uppercase text-[#43501D] mb-4 shadow-xs">
             <span className="w-2 h-2 rounded-full bg-[#C65A24] animate-pulse" />
             <span>03 / EARTHEN PALETTE EDITIONS</span>
@@ -130,7 +130,7 @@ export default function ThreeColorsShowcaseSection() {
                 className="w-full h-auto object-cover transform transition-transform duration-700 select-none"
               />
 
-              <div className="absolute top-4 left-4 z-20">
+              <div className="hidden sm:block absolute top-4 left-4 z-20">
                 <div className="px-3 py-1.5 rounded-full bg-[#43501D]/85 backdrop-blur-md border border-[#F6E9DB]/25 text-[#F6E9DB] text-[11px] font-medium tracking-wide flex items-center gap-1.5 shadow-md">
                   <Sparkles className="w-3.5 h-3.5 text-[#C65A24]" />
                   <span>Touch any edition to select</span>
@@ -150,15 +150,15 @@ export default function ThreeColorsShowcaseSection() {
                   >
                     <div className="relative flex items-center justify-center">
                       <div
-                        className={`w-9 h-9 sm:w-11 sm:h-11 rounded-full border-2 border-[#F6E9DB] flex items-center justify-center transition-all duration-300 shadow-xl ${
-                          isActive ? 'scale-110 ring-4 ring-white/60' : 'hover:scale-105 opacity-95'
+                        className={`w-7 h-7 sm:w-11 sm:h-11 rounded-full border-2 border-[#F6E9DB] flex items-center justify-center transition-all duration-300 shadow-xl ${
+                          isActive ? 'scale-110 ring-2 sm:ring-4 ring-white/60' : 'hover:scale-105 opacity-95'
                         }`}
                         style={{ backgroundColor: colorItem.code }}
                       >
                         {isActive ? (
-                          <Check className="w-5 h-5 text-white stroke-[2.5]" />
+                          <Check className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-white stroke-[2.5]" />
                         ) : (
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#F6E9DB]" />
+                          <span className="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#F6E9DB]" />
                         )}
                       </div>
                       {isActive && (
@@ -167,7 +167,7 @@ export default function ThreeColorsShowcaseSection() {
                     </div>
 
                     <div
-                      className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 px-3 py-1 rounded-full bg-[#43501D]/92 backdrop-blur-md border border-[#F6E9DB]/25 text-[#F6E9DB] text-[11px] font-semibold whitespace-nowrap shadow-lg transition-all ${
+                      className={`hidden sm:block absolute top-full left-1/2 -translate-x-1/2 mt-2 px-3 py-1 rounded-full bg-[#43501D]/92 backdrop-blur-md border border-[#F6E9DB]/25 text-[#F6E9DB] text-[11px] font-semibold whitespace-nowrap shadow-lg transition-all ${
                         isActive || hoveredColor === colorItem.name
                           ? 'opacity-100 translate-y-0'
                           : 'opacity-0 -translate-y-1 pointer-events-none'
@@ -180,9 +180,9 @@ export default function ThreeColorsShowcaseSection() {
               })}
             </div>
 
-            <div className="mt-3 flex items-center justify-between text-xs text-[#5C5544] px-2">
+            <div className="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px] sm:text-xs text-[#5C5544] px-1">
               <span className="flex items-center gap-1.5">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#43501D]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#43501D] shrink-0" />
                 100% Organic Linen Weave &amp; Wild Bamboo Spine
               </span>
               <span className="font-medium text-[#43501D]">
@@ -193,7 +193,7 @@ export default function ThreeColorsShowcaseSection() {
 
           {/* Right Column: Color Specs & Actions */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-[#FAF4EC] border border-[#DFCEB9] rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+            <div className="bg-[#FAF4EC] border border-[#DFCEB9] rounded-3xl p-4 sm:p-8 shadow-sm space-y-5 sm:space-y-6">
 
               <div className="flex items-start justify-between border-b border-[#E5D8C7] pb-5">
                 <div>

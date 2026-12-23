@@ -3,31 +3,31 @@ import { Star, Check, Sparkles } from 'lucide-react';
 
 export default function VoicesAndPressSection() {
   return (
-    <section id="voices-of-the-ritual" className="py-16 sm:py-24 bg-[#F6E9DB] relative border-t border-[#E5D8C7]">
+    <section id="voices-of-the-ritual" className="py-12 sm:py-24 bg-[#F6E9DB] relative border-t border-[#E5D8C7]">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
 
         {/* Top Press Logos Bar */}
-        <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-12 pb-12 sm:pb-16 mb-12 sm:mb-16 border-b border-[#D4C5B0] text-[#242117]">
-          <span className="font-serif-luxury text-lg sm:text-xl font-bold tracking-widest">
+        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 sm:gap-12 pb-8 sm:pb-16 mb-8 sm:mb-16 border-b border-[#D4C5B0] text-[#242117]">
+          <span className="font-serif-luxury text-base sm:text-xl font-bold tracking-widest">
             VOGUE
           </span>
           <span className="text-[#A7B08A] hidden sm:inline">|</span>
-          <span className="font-serif-luxury text-xl sm:text-2xl font-bold lowercase tracking-tight">
+          <span className="font-serif-luxury text-lg sm:text-2xl font-bold lowercase tracking-tight">
             goop
           </span>
           <span className="text-[#A7B08A] hidden sm:inline">|</span>
-          <span className="font-serif-luxury text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase">
+          <span className="font-serif-luxury text-[11px] sm:text-sm font-semibold tracking-[0.18em] uppercase">
             ARCHITECTURAL DIGEST
           </span>
           <span className="text-[#A7B08A] hidden sm:inline">|</span>
-          <span className="font-serif-luxury text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase">
+          <span className="font-serif-luxury text-[11px] sm:text-sm font-semibold tracking-[0.18em] uppercase">
             WELL+GOOD
           </span>
         </div>
 
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <div className="text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-3">
+        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-16">
+          <div className="text-[11px] sm:text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-2.5 sm:mb-3">
             VOICES OF THE RITUAL
           </div>
           <h2 className="font-serif-luxury text-3xl sm:text-4xl md:text-5xl text-[#242117] font-normal leading-tight">
@@ -53,10 +53,10 @@ export default function VoicesAndPressSection() {
         </div>
 
         {/* 3 Review / Practitioner Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-8 items-stretch">
 
           {/* Card 1 */}
-          <div className="rounded-3xl overflow-hidden relative shadow-sm border border-[#D4C5B0] aspect-[4/5] md:aspect-auto flex flex-col justify-end">
+          <div className="rounded-3xl overflow-hidden relative shadow-sm border border-[#D4C5B0] aspect-[4/3] sm:aspect-[4/5] md:aspect-auto flex flex-col justify-end min-h-[250px]">
             <img
               src="/assets/mora-mori/practitioner.png"
               alt="Elena Vass - Verified Bodywork Practitioner holding MODERN FOLK Meridian Tapper"

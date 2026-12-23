@@ -25,18 +25,18 @@ export default function ManifestoAndFooter() {
   return (
     <div>
       {/* 1. Upper Philosophy & Newsletter Section */}
-      <section id="brand-manifesto" className="py-20 sm:py-28 bg-[#FAF4EC] relative text-center overflow-hidden">
+      <section id="brand-manifesto" className="py-14 sm:py-28 bg-[#FAF4EC] relative text-center overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-8 relative z-10">
 
           <div className="flex justify-center mb-3">
             <TerracottaHorizonSunTile className="w-20 h-14" />
           </div>
 
-          <div className="text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-3">
+          <div className="text-[11px] sm:text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-3">
             AYURVEDA &middot; ASIAN BALANCE &middot; MODERN LIVING
           </div>
 
-          <h2 className="font-serif-luxury text-4xl sm:text-5xl md:text-6xl text-[#242117] font-normal leading-tight mb-4">
+          <h2 className="font-serif-luxury text-3xl sm:text-5xl md:text-6xl text-[#242117] font-normal leading-tight mb-4">
             Wellness for Everyday Life.{' '}
             <span className="relative inline-block">
               Slow Down.
@@ -57,26 +57,26 @@ export default function ManifestoAndFooter() {
             </span>
           </h2>
 
-          <p className="text-sm sm:text-base text-[#4A4335] font-normal max-w-xl mx-auto mb-10">
+          <p className="text-sm sm:text-base text-[#4A4335] font-normal max-w-xl mx-auto mb-8 sm:mb-10">
             Ayurveda, Asian balance and modern living, thoughtfully brought together.
           </p>
 
-          {/* Newsletter Input Pill Form */}
+          {/* Newsletter Input Form (Full-width stacked on Mobile, Pill Row on Desktop) */}
           <form
             onSubmit={handleSubscribe}
-            className="max-w-xl mx-auto bg-white border border-[#D4C5B0] rounded-full p-1.5 sm:p-2 shadow-sm flex items-center justify-between gap-2 focus-within:border-[#43501D] transition-colors"
+            className="max-w-xl mx-auto bg-white border border-[#D4C5B0] rounded-2xl sm:rounded-full p-2 sm:p-2 shadow-sm flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 focus-within:border-[#43501D] transition-colors"
           >
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="Enter your email for 15% off your first ritual"
-              className="flex-1 bg-transparent px-4 sm:px-6 py-2 text-xs sm:text-sm text-[#242117] placeholder:text-[#8D836D] focus:outline-none"
+              placeholder="Enter email for 15% off your first ritual"
+              className="flex-1 bg-transparent px-3.5 sm:px-6 py-2.5 sm:py-2 text-sm text-[#242117] placeholder:text-[#8D836D] focus:outline-none text-center sm:text-left"
               required
             />
             <button
               type="submit"
-              className="glow-btn-green text-[#F6E9DB] font-medium text-xs sm:text-sm px-5 sm:px-7 py-3 rounded-full flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0"
+              className="glow-btn-green text-[#F6E9DB] font-medium text-xs sm:text-sm px-6 py-3 rounded-xl sm:rounded-full flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0 w-full sm:w-auto"
             >
               <span>{subscribed ? 'CODE: RITUAL15' : 'JOIN THE FOLK'}</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -93,7 +93,7 @@ export default function ManifestoAndFooter() {
       </section>
 
       {/* 2. Footer Section — Reversed Forest Green (#43501D) with Seigaiha Base */}
-      <footer className="bg-[#43501D] text-[#F6E9DB] pt-16 sm:pt-20 pb-20 sm:pb-24 border-t border-[#333D15] relative overflow-hidden">
+      <footer className="bg-[#43501D] text-[#F6E9DB] pt-14 sm:pt-20 pb-24 sm:pb-24 border-t border-[#333D15] relative overflow-hidden">
         {/* Subtle Seigaiha border wave accent along lower footer edge (matches packaging) */}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-seigaiha-light opacity-65" />
 

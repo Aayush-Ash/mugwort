@@ -13,12 +13,12 @@ export default function DailyPracticeSection() {
   };
 
   return (
-    <section id="daily-practice" className="py-16 sm:py-24 bg-[#FAF4EC] relative">
+    <section id="daily-practice" className="py-12 sm:py-24 bg-[#FAF4EC] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
 
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-          <div className="text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-3">
+        <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-16">
+          <div className="text-[11px] sm:text-[12px] font-semibold tracking-[0.22em] uppercase text-[#5C5544] mb-2.5 sm:mb-3">
             MODERN LIVING IN PRACTICE
           </div>
           <h2 className="font-serif-luxury text-3xl sm:text-4xl md:text-5xl text-[#242117] font-normal leading-tight">
@@ -43,12 +43,12 @@ export default function DailyPracticeSection() {
           </h2>
         </div>
 
-        {/* 4 Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+        {/* 2x2 Grid on Mobile, 4-Column Row on Desktop */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
           {DAILY_PRACTICES.map((item) => (
             <div
               key={item.id}
-              className="group relative rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 bg-[#43501D] aspect-[3/4] flex flex-col justify-end border border-[#D4C5B0]"
+              className="group relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 bg-[#43501D] aspect-[3/4] flex flex-col justify-end border border-[#D4C5B0]"
             >
               <img
                 src={item.image}
@@ -56,25 +56,25 @@ export default function DailyPracticeSection() {
                 className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
               />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-[#222911]/92 via-[#222911]/30 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#222911]/95 via-[#222911]/35 to-transparent pointer-events-none" />
 
-              <div className="absolute top-4 left-4 z-10">
-                <span className="bg-[#2D4A5A]/80 backdrop-blur-sm px-2.5 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase text-[#F6E9DB]">
+              <div className="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 z-10">
+                <span className="bg-[#2D4A5A]/85 backdrop-blur-sm px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[9px] sm:text-[10px] font-semibold tracking-wider uppercase text-[#F6E9DB]">
                   {item.tag}
                 </span>
               </div>
 
-              <div className="relative z-10 p-5 space-y-2 text-[#F6E9DB]">
-                <div className="flex items-center gap-2.5">
-                  <div className="p-1.5 rounded-lg bg-[#43501D]/70 backdrop-blur-md border border-[#A7B08A]/40">
+              <div className="relative z-10 p-3 sm:p-5 space-y-1 sm:space-y-2 text-[#F6E9DB]">
+                <div className="flex items-center gap-1.5 sm:gap-2.5">
+                  <div className="hidden sm:block p-1.5 rounded-lg bg-[#43501D]/70 backdrop-blur-md border border-[#A7B08A]/40">
                     {getIcon(item.icon)}
                   </div>
-                  <h3 className="font-serif-luxury text-xl sm:text-2xl font-normal text-[#F6E9DB]">
+                  <h3 className="font-serif-luxury text-base sm:text-2xl font-normal text-[#F6E9DB] leading-tight">
                     {item.title}
                   </h3>
                 </div>
 
-                <p className="text-xs sm:text-[13px] text-[#F6E9DB]/85 leading-relaxed font-normal">
+                <p className="text-[11px] sm:text-[13px] text-[#F6E9DB]/85 leading-snug sm:leading-relaxed font-normal line-clamp-2 sm:line-clamp-none">
                   {item.subtitle}
                 </p>
               </div>

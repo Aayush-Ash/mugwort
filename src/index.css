@@ -14,6 +14,10 @@
 }
 
 @layer base {
+  html, body {
+    overflow-x: hidden;
+  }
+
   * {
     font-family: 'Inter', 'Source Sans 3', system-ui, -apple-system, sans-serif;
   }
@@ -22,6 +26,14 @@
     font-family: 'Newsreader', 'Cormorant Garamond', Georgia, serif;
     letter-spacing: -0.015em;
   }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Terracotta Aura Glow (Most Loved / Featured Accent) */

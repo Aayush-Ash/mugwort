@@ -26,7 +26,7 @@ function StoreLayout() {
   const frameWidth = viewportMode === 'mobile-iphone' ? 'max-w-[410px]' : viewportMode === 'mobile-galaxy' ? 'max-w-[430px]' : 'w-full';
 
   return (
-    <div className={`min-h-screen bg-[#FAF4EC] text-[#242117] ${isMobileSim ? 'py-8 px-2 flex flex-col items-center justify-center bg-[#2A3312]' : ''}`}>
+    <div className={`min-h-screen overflow-x-hidden bg-[#FAF4EC] text-[#242117] ${isMobileSim ? 'py-8 px-2 flex flex-col items-center justify-center bg-[#2A3312]' : ''}`}>
       
       {/* Device Viewport Bar if Mobile Simulator is Active */}
       {isMobileSim && (
